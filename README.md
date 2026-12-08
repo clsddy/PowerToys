@@ -1,3 +1,5 @@
+[中文文档](README.zh-CN.md)
+
 <p align="center">
     <picture>
       <source media="(prefers-color-scheme: light)" srcset="./doc/images/readme/pt-hero.light.png" />
